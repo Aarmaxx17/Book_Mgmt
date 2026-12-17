@@ -1,0 +1,8 @@
+{
+  "rewrites": [
+    {
+      "source": "/(.*)",
+      "destination": "/book_mgmt/wsgi.py"
+    }
+  ]
+}
